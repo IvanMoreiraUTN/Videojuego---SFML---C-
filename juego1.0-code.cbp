@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="juego1.0-code" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/juego0" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="SFML-2.5.1/include" />
+				</Compiler>
+				<Linker>
+					<Add library="sfml-graphics-d" />
+					<Add library="sfml-window-d" />
+					<Add library="sfml-system-d" />
+					<Add library="sfml-audio-d" />
+					<Add directory="SFML-2.5.1/lib" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/juego0" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="include" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+					<Add library="sfml-graphics" />
+					<Add library="sfml-window" />
+					<Add library="sfml-system" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add directory="C:/projects/c++/juego0.1-code/SFML-2.5.1/include" />
+		</Compiler>
+		<Linker>
+			<Add directory="C:/projects/c++/juego0.1-code/SFML-2.5.1/lib" />
+		</Linker>
+		<Unit filename="Cactus.cpp" />
+		<Unit filename="Cactus.h" />
+		<Unit filename="Colisionable.cpp" />
+		<Unit filename="Colisionable.h">
+			<Option target="Release" />
+		</Unit>
+		<Unit filename="Disparos.cpp" />
+		<Unit filename="Disparos.h" />
+		<Unit filename="Enemigo.cpp" />
+		<Unit filename="Enemigo.h" />
+		<Unit filename="Escorpion.cpp" />
+		<Unit filename="Escorpion.h" />
+		<Unit filename="Mapa.cpp" />
+		<Unit filename="Mapa.h" />
+		<Unit filename="Moneda.cpp" />
+		<Unit filename="Moneda.h" />
+		<Unit filename="MonedaOro.cpp" />
+		<Unit filename="MonedaOro.h" />
+		<Unit filename="MonedaPlata.cpp" />
+		<Unit filename="MonedaPlata.h" />
+		<Unit filename="Obstaculos.cpp" />
+		<Unit filename="Obstaculos.h" />
+		<Unit filename="PlataformaChica.h" />
+		<Unit filename="PlataformaGrande.cpp" />
+		<Unit filename="PlataformaGrande.h" />
+		<Unit filename="PlataformaGrande2.cpp" />
+		<Unit filename="PlataformaGrande2.h" />
+		<Unit filename="PlataformaMediana2.cpp" />
+		<Unit filename="PlataformaMediana2.h" />
+		<Unit filename="PlataformaMediana3.cpp" />
+		<Unit filename="PlataformaMediana3.h" />
+		<Unit filename="Plataformas.cpp" />
+		<Unit filename="Plataformas.h" />
+		<Unit filename="PlataformasChica.cpp" />
+		<Unit filename="PowerUP.cpp" />
+		<Unit filename="PowerUp.h" />
+		<Unit filename="calavera.cpp" />
+		<Unit filename="calavera.h" />
+		<Unit filename="cb.bmp" />
+		<Unit filename="entidad.cpp" />
+		<Unit filename="entidad.h" />
+		<Unit filename="gamePlay.cpp" />
+		<Unit filename="gamePlay.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="menu.cpp" />
+		<Unit filename="menu.h" />
+		<Unit filename="personaje.cpp" />
+		<Unit filename="personaje.h" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
